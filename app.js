@@ -1,4 +1,4 @@
-/* March rabbit — v1 (vanilla, no dependencies) */
+/* March rabbit — v2.0 (vanilla, no dependencies) */
 (function () {
   'use strict';
 
@@ -70,6 +70,19 @@
       else if (e.key === 'Home') next = tabs[0];
       else if (e.key === 'End') next = tabs[tabs.length - 1];
       if (next) { e.preventDefault(); activate(next, true); }
+    });
+  });
+
+  /* ---------- FOOD / WELLNESS axis jumps ---------- */
+  var jumpers = Array.prototype.slice.call(document.querySelectorAll('[data-open]'));
+  jumpers.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-open');
+      var target = document.querySelector('.tab[data-tab="' + key + '"]');
+      if (!target) return;
+      activate(target, false);
+      var menu = document.getElementById('menu');
+      if (menu) menu.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
 
