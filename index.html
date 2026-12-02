@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>마치래빗 | 샐러드, 그 이상의 든든한 한 끼</title>
+<meta name="description" content="2013년 가로수길에서 시작한 국내 1세대 샐러드 레스토랑, 마치래빗. 2013년부터 이어온 시그니처 메뉴와 후무스 쿠키, 1인 창업 EQC 시스템을 소개합니다.">
+<meta name="theme-color" content="#134611">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 46'%3E%3Cpath d='M14 26c-3.4-6-4.2-12.6-2.6-20.6 3.5 6.4 4.2 12.8 2.6 20.6Z' fill='%23D7EE7A'/%3E%3Cpath d='M14 26c3.4-6 4.2-12.6 2.6-20.6-3.5 6.4-4.2 12.8-2.6 20.6Z' fill='%23D7EE7A'/%3E%3Cpath d='M28 26c-3.4-6-4.2-12.6-2.6-20.6 3.5 6.4 4.2 12.8 2.6 20.6Z' fill='%238CC63F'/%3E%3Cpath d='M28 26c3.4-6 4.2-12.6 2.6-20.6-3.5 6.4-4.2 12.8-2.6 20.6Z' fill='%238CC63F'/%3E%3Cpath d='M42 26c-3.4-6-4.2-12.6-2.6-20.6 3.5 6.4 4.2 12.8 2.6 20.6Z' fill='%232E7D32'/%3E%3Cpath d='M42 26c3.4-6 4.2-12.6 2.6-20.6-3.5 6.4-4.2 12.8-2.6 20.6Z' fill='%232E7D32'/%3E%3Cpath d='M3 28h50c0 10-9.5 17-25 17S3 38 3 28Z' fill='%23134611'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- ==== SVG sprite ==================================================== -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-mark" viewBox="0 0 56 46">
+      <g fill="#D7EE7A">
+        <path d="M14 26c-3.4-6-4.2-12.6-2.6-20.6 3.5 6.4 4.2 12.8 2.6 20.6Z"/>
+        <path d="M14 26c3.4-6 4.2-12.6 2.6-20.6-3.5 6.4-4.2 12.8-2.6 20.6Z"/>
+      </g>
+      <g fill="#8CC63F">
+        <path d="M28 26c-3.4-6-4.2-12.6-2.6-20.6 3.5 6.4 4.2 12.8 2.6 20.6Z"/>
+        <path d="M28 26c3.4-6 4.2-12.6 2.6-20.6-3.5 6.4-4.2 12.8-2.6 20.6Z"/>
+      </g>
+      <g fill="#2E7D32">
+        <path d="M42 26c-3.4-6-4.2-12.6-2.6-20.6 3.5 6.4 4.2 12.8 2.6 20.6Z"/>
+        <path d="M42 26c3.4-6 4.2-12.6 2.6-20.6-3.5 6.4-4.2 12.8-2.6 20.6Z"/>
+      </g>
+      <path d="M3 28h50c0 10-9.5 17-25 17S3 38 3 28Z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="i-ear" viewBox="0 0 26 24">
+      <path d="M13 24C9.6 18.4 8.8 11.6 10.4 4.4c3.5 6.4 4.2 13 2.6 19.6Z" fill="currentColor"/>
+      <path d="M13 24c3.4-5.6 4.2-12.4 2.6-19.6C12.1 10.8 11.4 17.4 13 24Z" fill="currentColor"/>
+    </symbol>
+
+    <pattern id="p-ears" width="52" height="24" patternUnits="userSpaceOnUse">
+      <path d="M13 24C9.6 18.4 8.8 11.6 10.4 4.4c3.5 6.4 4.2 13 2.6 19.6Z" fill="#2E7D32"/>
+      <path d="M13 24c3.4-5.6 4.2-12.4 2.6-19.6C12.1 10.8 11.4 17.4 13 24Z" fill="#2E7D32"/>
+      <path d="M39 24c-3.4-5.6-4.2-12.4-2.6-19.6 3.5 6.4 4.2 13 2.6 19.6Z" fill="#1C5C26"/>
+      <path d="M39 24c3.4-5.6 4.2-12.4 2.6-19.6C38.1 10.8 37.4 17.4 39 24Z" fill="#1C5C26"/>
+    </pattern>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<!-- ==== Header ======================================================== -->
+<header class="site-head" id="site-head">
+  <div class="head-in">
+    <a class="brand" href="#top" aria-label="마치래빗 홈으로">
+      <svg class="brand-mark" aria-hidden="true"><use href="#i-mark"></use></svg>
+      <span class="brand-txt">
+        <strong>March rabbit</strong>
+        <small>Salad · ESTD 2013</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#about">브랜드</a>
+      <a href="#menu">시그니처 메뉴</a>
+      <a href="#hummus">후무스 쿠키</a>
+      <a href="#franchise">1인 창업</a>
+      <a href="#contact">문의</a>
+    </nav>
+
+    <a class="head-cta" href="#hummus">
+      <span>후무스 쿠키</span>
+      <em>Coming soon</em>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==== Hero ======================================================== -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">
+          <svg class="kicker-mark" aria-hidden="true"><use href="#i-ear"></use></svg>
+          ESTD 2013 <span class="dot">·</span> THE FIRST &amp; BEST
+        </p>
+
+        <h1>
+          샐러드, 그 이상의<br>
+          <span class="hl">든든한</span> 한 끼
+        </h1>
+
+        <p class="hero-sub">
+          2013년 가로수길에서 시작해 한국의 샐러드 문화를 만든 마치래빗.
+          한 그릇에 진정성을 담아, 오늘도 어제보다 나은 한 끼를 만듭니다.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#menu">시그니처 메뉴 보기</a>
+          <a class="btn btn-line" href="#hummus">후무스 쿠키 <span class="btn-tag">준비 중</span></a>
+          <a class="link-arrow" href="#franchise">1인 창업·협업 문의 <span aria-hidden="true">→</span></a>
+        </div>
+
+        <dl class="hero-stats">
+          <div>
+            <dt>2013</dt>
+            <dd>가로수길 1호점<br><small>국내 첫 샐러드 전문 레스토랑</small></dd>
+          </div>
+          <div>
+            <dt class="dynamic-years">14년</dt>
+            <dd>샐러드 한 우물<br><small>업계 최장수 브랜드</small></dd>
+          </div>
+          <div>
+            <dt>100만<sup>+</sup></dt>
+            <dd>누적 라이스볼<br><small>2015년 국내 최초 포케</small></dd>
+          </div>
+          <div>
+            <dt>3년</dt>
+            <dd>100 Taste of Seoul<br><small>채식 50선 연속 선정</small></dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="hero-visual">
+        <div class="hero-slab" aria-hidden="true"></div>
+        <div class="hero-frame">
+          <img src="assets/exterior.jpg" width="1082" height="857" alt="노란 벽돌 외관에 초록색 간판을 단 마치래빗 가로수길 매장" fetchpriority="high">
+        </div>
+        <figcaption class="hero-caption">
+          <span class="cap-num">2013</span>
+          <span>가로수길 1호점,<br>마치래빗이 문을 연 자리</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ==== Ticker ====================================================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>The FIRST</span><svg class="tk-ear"><use href="#i-ear"></use></svg>
+      <span>The LONGEST</span><svg class="tk-ear"><use href="#i-ear"></use></svg>
+      <span>The BEST</span><svg class="tk-ear"><use href="#i-ear"></use></svg>
+      <span>Better than before</span><svg class="tk-ear"><use href="#i-ear"></use></svg>
+      <span>The FIRST</span><svg class="tk-ear"><use href="#i-ear"></use></svg>
+      <span>The LONGEST</span><svg class="tk-ear"><use href="#i-ear"></use></svg>
+      <span>The BEST</span><svg class="tk-ear"><use href="#i-ear"></use></svg>
+      <span>Better than before</span><svg class="tk-ear"><use href="#i-ear"></use></svg>
+    </div>
+  </div>
+
+  <!-- ==== About / Heritage ============================================ -->
+  <section class="about" id="about">
+    <span class="giant-word" aria-hidden="true">ABOUT US</span>
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow"><span>01</span> ABOUT US</p>
+        <h2>한 그릇에 담은<br><span class="hl">진정성</span>, 2013년부터</h2>
+        <p class="sec-lead">
+          마치래빗은 대한민국에서 샐러드 레스토랑의 지표가 되었습니다.
+          2013년부터 지금까지 늘 탑 티어를 유지해 왔고,
+          오랜 세월이 지난 오늘도 오롯이 남아 있는 1세대 레스토랑은 마치래빗이 유일합니다.
+        </p>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            2013년 5월 27일, 서울 가로수길. 샐러드를 한 끼로 만든
+            국내 첫 샐러드 전문 레스토랑이 문을 열었습니다.
+            그때부터 마치래빗은 샐러드 업계에서 늘 탑 티어를 유지했고,
+            수많은 경쟁상대와 비교당했지만 여전히 오롯이 남아 있는 레스토랑은
+            마치래빗이 유일합니다.
+          </p>
+          <p>
+            그 이유는 우리의 가치가 <strong>'진정성'</strong>에 있기 때문입니다.
+            마치래빗에서 만드는 모든 음식은 소비자들이 한 끼 안에서
+            건강하게, 배부르게, 맛있게 먹어야 한다는 음식의 기본을 지킵니다.
+            단순한 한 끼에서 어제보다 좀 더 나은 오늘을 찾을 수 있다는 것 —
+            마치래빗이 최고가 될 수 있는 비결은 한 그릇에 진정성을 담았기 때문입니다.
+          </p>
+          <p class="pull">
+            “샐러드가 <span class="hl">든든한 한 끼</span>가 될 수 있다는 것.”
+          </p>
+        </div>
+
+        <figure class="about-photo reveal">
+          <div class="arch">
+            <img src="assets/chef.jpg" width="673" height="1369" loading="lazy" alt="박완기 대표가 흰 장갑을 끼고 샐러드를 볼에 담고 있는 모습">
+          </div>
+          <figcaption>
+            <strong>박완기</strong> 마치래빗 대표
+            <span>2013년 가로수길에서 시작한 한 사람의 조리</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- store space -->
+      <div class="about-space reveal">
+        <figure>
+          <div class="pic"><img src="assets/interior-1.jpg" width="566" height="412" loading="lazy" alt="나무 테이블과 초록 벽, 천장의 꽃 장식이 있는 마치래빗 가로수길 매장 홀"></div>
+          <figcaption>가로수길 1호점 · 홀<span>2013년, 나무 테이블과 초록 벽</span></figcaption>
+        </figure>
+        <figure>
+          <div class="pic"><img src="assets/interior-2.jpg" width="566" height="413" loading="lazy" alt="카운터와 오픈 주방, 초록 벽이 이어지는 마치래빗 매장 내부"></div>
+          <figcaption>카운터와 오픈 키친<span>한 사람의 손이 닿는 거리</span></figcaption>
+        </figure>
+      </div>
+
+      <!-- before / after -->
+      <div class="beforeafter reveal">
+        <figure>
+          <div class="pic"><img src="assets/before-2012.jpg" width="698" height="769" loading="lazy" alt="2012년, 마치래빗이 문을 열기 전 가로수길 건물의 모습"></div>
+          <figcaption><span class="ba-year">2012</span> 마치래빗이 문을 열기 전</figcaption>
+        </figure>
+        <div class="ba-arrow" aria-hidden="true">
+          <span>→</span>
+          <em>2013.05.27</em>
+        </div>
+        <figure>
+          <div class="pic"><img src="assets/after-2013.jpg" width="738" height="769" loading="lazy" alt="2013년, 노란색과 초록색으로 단장한 마치래빗 가로수길 매장"></div>
+          <figcaption><span class="ba-year">2013</span> 가로수길 1호점, 그날의 색</figcaption>
+        </figure>
+      </div>
+
+      <!-- pillars -->
+      <div class="pillars">
+        <article class="pillar reveal">
+          <span class="pillar-key">THE FIRST</span>
+          <h3>국내 1호 샐러드 레스토랑</h3>
+          <p>2013년, 샐러드를 한 끼로 만든 첫 브랜드. 이후 2015년에는 국내 최초로 샐러드와 밥을 함께 즐기는 라이스볼(포케)을 선보이며 새로운 식문화를 열었습니다.</p>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar-key">THE LONGEST</span>
+          <h3><span class="dynamic-years">14년</span>을 버텨낸 유일한 이름</h3>
+          <p>업계 최초가 가장 오래되긴 힘듭니다. 하지만 우리는 살아남았습니다. 마치래빗이 걸어가는 길은 역사 그 자체입니다.</p>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar-key">THE BEST</span>
+          <h3>무엇보다 맛으로</h3>
+          <p>맛으로는 이미 검증 완료. 서울미식안내서 <em>100 Taste of Seoul</em> 채식 50선에 2022·2023·2024 3년 연속 선정되었습니다.</p>
+        </article>
+      </div>
+
+      <!-- timeline -->
+      <ol class="timeline reveal">
+        <li>
+          <span class="tl-year">2013.05</span>
+          <div><strong>가로수길 1호점 오픈</strong><span>국내 첫 샐러드 전문 레스토랑</span></div>
+        </li>
+        <li>
+          <span class="tl-year">2015.01</span>
+          <div><strong>라이스볼 · 포케 국내 최초 런칭</strong><span>샐러드와 밥을 함께 먹는 새로운 식문화</span></div>
+        </li>
+        <li>
+          <span class="tl-year">2015—</span>
+          <div><strong>라이스볼 누적 100만 그릇</strong><span>스테디셀러로 자리 잡은 대표 메뉴</span></div>
+        </li>
+        <li>
+          <span class="tl-year">2022—24</span>
+          <div><strong>100 Taste of Seoul 채식 50선 3년 연속</strong><span>샐러드 레스토랑 중 유일</span></div>
+        </li>
+        <li>
+          <span class="tl-year">2025</span>
+          <div><strong>서초구 음식점 위생컨설팅 최우수업소 선정</strong><span>위생과 품질 관리의 모범</span></div>
+        </li>
+        <li>
+          <span class="tl-year">2026</span>
+          <div><strong>서울시 통쾌한 한끼(외식도 집밥처럼) 선정</strong><span>건강한 외식 문화를 이끄는 한 끼</span></div>
+        </li>
+      </ol>
+
+      <!-- press archive -->
+      <details class="press reveal">
+        <summary>
+          <span class="press-title">방송 · 매거진 아카이브</span>
+          <span class="press-range">2013 — 2023</span>
+          <span class="press-hint">펼치기</span>
+        </summary>
+        <div class="press-body">
+          <div class="press-col">
+            <h4>방송</h4>
+            <ul>
+              <li><span>’13</span> 채널N 팔로우미 · KBS 굿모닝 대한민국 666회</li>
+              <li><span>’14</span> KBS W 애프터스쿨 뷰티바이블</li>
+              <li><span>’15</span> 네이버 스타캐스트 아이엠 효성 EP4 · 텐진 TV 뷰티트렌드 맛집</li>
+              <li><span>’16</span> 온스타일 마이보디가드 9회 · JTBC 이승연의 위드유 2회 · SBS 생활방송 투데이</li>
+              <li><span>’17</span> JTBC 오늘 굿데이</li>
+            </ul>
+          </div>
+          <div class="press-col">
+            <h4>매거진</h4>
+            <ul>
+              <li><span>’13</span> 코스모폴리탄 · 레몬트리 · 비엔 · 쎄씨 · 에센 · 매일경제시티라이프 · 그루브 · 불링</li>
+              <li><span>’14</span> 비아우어액션걸 · 바앤다이닝 · 매중 마리끌레르 · 트레블러 · 어라운드</li>
+              <li><span>’15</span> 월간식당 · MUINE · W · 아레나 · 더셀러브리티 · 더컬러리 · 주부생활</li>
+              <li><span>’16</span> 더라이트 · 주부생활 스타일러 · 올리브매거진 · 헬스조선</li>
+              <li><span>’17</span> 싱글즈</li>
+            </ul>
+          </div>
+          <p class="press-note">※ 2013년부터 2023년까지의 방송·매거진 소개 기록을 요약했습니다.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ==== Quote band ================================================== -->
+  <section class="quote-band">
+    <div class="qb-inner">
+      <figure class="qb-photo">
+        <img src="assets/sign.jpg" width="1120" height="1047" loading="lazy" alt="마치래빗 2층으로 안내하는 초록색 화살표 간판">
+      </figure>
+      <blockquote>
+        <p class="qb-en">A salad can even<br>qualify as a <em>filling meal</em>.</p>
+        <p class="qb-ko">샐러드가, 든든한 한 끼가 될 수 있다는 것.</p>
+      </blockquote>
+    </div>
+    <svg class="ear-row" aria-hidden="true"><rect width="100%" height="100%" fill="url(#p-ears)"/></svg>
+  </section>
+
+  <!-- ==== Signature menu ============================================== -->
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow"><span>02</span> SIGNATURE MENU</p>
+        <h2>2013년부터 다듬어 온<br>마치래빗의 <span class="hl">한 그릇</span></h2>
+        <p class="sec-lead">
+          따뜻한 단백질, 구운 양배추, 그리고 2015년 국내 최초로 시작한 라이스볼까지.
+          지금도 가장 많이 팔리는 메뉴가 가장 오래된 메뉴입니다.
+        </p>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="메뉴 카테고리">
+        <button class="tab is-active" role="tab" id="tab-lowslow" aria-controls="panel-lowslow" aria-selected="true" data-tab="lowslow"><b>01</b> 저속노화</button>
+        <button class="tab" role="tab" id="tab-rice" aria-controls="panel-rice" aria-selected="false" data-tab="rice" tabindex="-1"><b>02</b> 오리지널 라이스볼</button>
+        <button class="tab" role="tab" id="tab-hot" aria-controls="panel-hot" aria-selected="false" data-tab="hot" tabindex="-1"><b>03</b> 핫스터프</button>
+        <button class="tab" role="tab" id="tab-new" aria-controls="panel-new" aria-selected="false" data-tab="new" tabindex="-1"><b>04</b> 신메뉴 <i class="tab-new">NEW</i></button>
+        <button class="tab" role="tab" id="tab-vegan" aria-controls="panel-vegan" aria-selected="false" data-tab="vegan" tabindex="-1"><b>05</b> 해피비건</button>
+      </div>
+
+      <!-- 저속노화 -->
+      <div class="panel is-active" role="tabpanel" id="panel-lowslow" aria-labelledby="tab-lowslow" data-panel="lowslow">
+        <div class="panel-head">
+          <h3>Slow Aging <span>저속노화 시리즈</span></h3>
+          <p>2015년부터 구운 양배추를 중심으로 저속노화 푸드를 제안해 왔습니다. 흑미와 귀리로 지은 고소한 밥 위에 구운 채소와 계란 지단, 두부 스테이크·닭안심·서울 미트볼 세 가지 단백질 옵션을 더한 구성입니다.</p>
+        </div>
+        <div class="card-grid three">
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/lowslow-1.jpg" width="520" height="500" loading="lazy" alt="두부 스테이크와 구운 양배추, 달걀지단이 담긴 저속노화 포케"></div>
+            <figcaption>
+              <strong>저속노화 포케 · 두부스테이크</strong>
+              <span class="m-en">Tofu Steak</span>
+              <p>구운 양배추와 흑미밥, 계란지단 위에 두부 스테이크를 올린 식물성 구성.</p>
+            </figcaption>
+          </figure>
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/lowslow-2.jpg" width="520" height="500" loading="lazy" alt="서울 미트볼과 구운 양배추가 담긴 저속노화 포케"></div>
+            <figcaption>
+              <strong>저속노화 포케 · 서울미트볼</strong>
+              <span class="m-en">Seoul Meatball</span>
+              <p>불고기 맛 미트볼을 따뜻하게 올려 든든함을 더한 메인 스타일.</p>
+            </figcaption>
+          </figure>
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/lowslow-3.jpg" width="520" height="500" loading="lazy" alt="닭안심과 구운 채소가 담긴 저속노화 포케"></div>
+            <figcaption>
+              <strong>저속노화 포케 · 양배추와 치킨</strong>
+              <span class="m-en">Cabbage &amp; Chicken</span>
+              <p>부드러운 닭안심과 구운 양배추로 단백질과 채소를 한 번에.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- HOT STUFF -->
+      <div class="panel" role="tabpanel" id="panel-hot" aria-labelledby="tab-hot" data-panel="hot" hidden>
+        <div class="panel-head">
+          <h3>Hot Stuff <span>따뜻한 단백질</span></h3>
+          <p>인간의 몸은 차가운 음식보다 따뜻한 음식을 더 선호합니다. 2013년부터 마치래빗이 고집해 온 것은, 샐러드 위에 올리는 단백질도 따뜻하게라는 것.</p>
+        </div>
+        <div class="hot-row">
+          <figure class="hot-card">
+            <img src="assets/hot-1.jpg" width="295" height="956" loading="lazy" alt="구운 패티와 채소, 달걀지단이 올라간 따뜻한 샐러드">
+            <figcaption><strong>구운 단백질</strong><span>따뜻하게 올린 메인</span></figcaption>
+          </figure>
+          <figure class="hot-card">
+            <img src="assets/hot-2.jpg" width="295" height="956" loading="lazy" alt="구운 두부와 병아리콩, 버섯이 올라간 따뜻한 샐러드">
+            <figcaption><strong>구운 채소 · 콩</strong><span>고소하게 구워낸 토핑</span></figcaption>
+          </figure>
+          <figure class="hot-card">
+            <img src="assets/hot-3.jpg" width="295" height="956" loading="lazy" alt="케이준 새우와 그린 후무스가 올라간 따뜻한 샐러드">
+            <figcaption><strong>케이준 쉬림프</strong><span>매콤하게 구운 새우</span></figcaption>
+          </figure>
+        </div>
+        <ul class="chips">
+          <li>+ 구운 닭고기</li><li>+ 불고기 미트볼</li><li>+ 케이준 쉬림프</li><li>+ 구운 야채</li>
+        </ul>
+      </div>
+
+      <!-- 라이스볼 -->
+      <div class="panel" role="tabpanel" id="panel-rice" aria-labelledby="tab-rice" data-panel="rice" hidden>
+        <div class="panel-head">
+          <h3>Original Rice Bowl <span>오리지널 라이스볼</span></h3>
+          <p>2015년 1월 7일, 마치래빗은 국내 최초로 샐러드와 밥을 함께 즐기는 라이스볼 — 포케 시리즈를 선보였습니다. 당시만 해도 낯설던 조합은 결국 새로운 식문화의 시작이 되었습니다.</p>
+        </div>
+        <div class="rice-stat">
+          <span class="rice-num">1,000,000<sup>+</sup></span>
+          <span class="rice-label">누적 판매된 라이스볼<br><small>2015년 런칭 이후 · 마치래빗 전 매장 누적</small></span>
+        </div>
+        <div class="card-grid three">
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/rice-1.jpg" width="520" height="500" loading="lazy" alt="구운 두부와 버섯이 올라간 두부 포케"></div>
+            <figcaption>
+              <strong>두부포케</strong>
+              <span class="m-en">Tofu Poke</span>
+              <p>담백한 두부와 버섯, 채소를 담은 식물성 라이스볼.</p>
+            </figcaption>
+          </figure>
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/rice-2.jpg" width="520" height="500" loading="lazy" alt="불고기 미트볼과 계란후라이가 올라간 포케"></div>
+            <figcaption>
+              <strong>불고기 미트볼 포케</strong>
+              <span class="m-en">Bulgogi Meatball</span>
+              <p>달콤 짭짤한 불고기 미트볼과 계란후라이를 올린 든든한 한 그릇.</p>
+            </figcaption>
+          </figure>
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/rice-3.jpg" width="520" height="500" loading="lazy" alt="치킨과 양상추, 노란 소스가 어우러진 치킨 포케"></div>
+            <figcaption>
+              <strong>치킨포케볼</strong>
+              <span class="m-en">Chicken Poke</span>
+              <p>가장 많이 팔려 온 스테디셀러. 닭고기와 아삭한 채소의 조합.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 해피비건 -->
+      <div class="panel" role="tabpanel" id="panel-vegan" aria-labelledby="tab-vegan" data-panel="vegan" hidden>
+        <div class="panel-head">
+          <h3>Happy Vegan <span>해피비건 샐러드</span></h3>
+          <p>2013년, 대한민국에 샐러드 레스토랑을 처음 열었을 때부터 마치래빗이 가장 궁금하게 만들어 온 메뉴가 바로 해피비건 샐러드입니다. “다양한 식물성 단백질을 어떻게 하면 더 편하고 맛있게 즐길 수 있을까?” — 이 질문에서 시작해 지금까지 끊임없이 진화해 왔습니다.</p>
+        </div>
+        <div class="card-grid two">
+          <figure class="m-card wide">
+            <div class="m-pic"><img src="assets/vegan-1.jpg" width="796" height="500" loading="lazy" alt="구운 양배추와 두부, 당근라페가 담긴 해피비건 샐러드"></div>
+            <figcaption>
+              <strong>해피비건 · 구운 양배추</strong>
+              <span class="m-en">Roasted Cabbage</span>
+              <p>구운 양배추를 베이스로 한 저속노화 샐러드 — 깊은 풍미와 건강함을 담은 메인 스타일.</p>
+            </figcaption>
+          </figure>
+          <figure class="m-card wide">
+            <div class="m-pic"><img src="assets/vegan-2.jpg" width="822" height="502" loading="lazy" alt="두부 스테이크와 그린 후무스, 병아리콩이 담긴 미니 해피비건 샐러드"></div>
+            <figcaption>
+              <strong>미니 해피비건</strong>
+              <span class="m-en">Mini Happy Vegan</span>
+              <p>양상추를 베이스로 가볍고 산뜻하게 즐기는 데일리 스타일.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 신메뉴 -->
+      <div class="panel" role="tabpanel" id="panel-new" aria-labelledby="tab-new" data-panel="new" hidden>
+        <div class="panel-head">
+          <h3>New Arrivals <span>마치래빗 신메뉴</span></h3>
+          <p>차가운 샐러드보다 편하게 몸을 데워 주는 웜 샐러드 리조또·파스타부터 당 부담을 낮춘 저당제육 포케까지, 마치래빗의 새로운 한 그릇입니다.</p>
+        </div>
+        <div class="card-grid three">
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/risotto.jpg" width="890" height="880" loading="lazy" alt="토마토 소스와 닭안심, 구운 양배추가 어우러진 리조또"></div>
+            <figcaption>
+              <strong>리조또 토마토 치킨 웜 샐러드</strong>
+              <span class="m-en">Risotto · Warm Salad</span>
+              <p>따뜻하게 구운 양배추에 부드러운 닭 안심과 산미 높은 토마토 소스를 담은 새로운 개념의 리조또.</p>
+            </figcaption>
+          </figure>
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/pasta.jpg" width="900" height="900" loading="lazy" alt="삼색 푸실리 파스타와 토마토 소스 닭안심이 담긴 토마토 치킨 웜 샐러드 파스타"></div>
+            <figcaption>
+              <strong>토마토 치킨 웜 샐러드 파스타</strong>
+              <span class="m-en">Warm Salad Pasta</span>
+              <p>삼색 푸실리 파스타와 구운 양배추, 진한 토마토 치킨을 따뜻하게 비벼 먹는 든든한 웜 파스타.</p>
+            </figcaption>
+          </figure>
+          <figure class="m-card">
+            <div class="m-pic"><img src="assets/lowsugar-jeyuk.jpg" width="900" height="893" loading="lazy" alt="저당 제육과 구운 양배추, 버섯, 달걀지단, 잡곡밥이 담긴 저당제육 포케"></div>
+            <figcaption>
+              <strong>저당제육 포케</strong>
+              <span class="m-en">Low Sugar Poke</span>
+              <p>당은 낮추고 맛은 살린 저당 제육에 구운 양배추·버섯·계란지단·잡곡밥을 조화롭게 담은 한 그릇.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <p class="menu-note reveal">
+        ※ 메뉴 구성과 가격은 매장·배달앱 사정에 따라 달라질 수 있습니다.
+        본점은 현재 배달 전문으로 운영하며, 쿠팡이츠·배달의민족·요기요에서 만나 보실 수 있습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==== Hummus cookie =============================================== -->
+  <section class="hummus" id="hummus">
+    <div class="wrap hummus-grid">
+      <div class="hummus-art reveal">
+        <div class="hc-arch">
+          <!-- 토끼 모양 후무스 쿠키 (일러스트) -->
+          <svg class="cookie" viewBox="0 0 260 300" role="img" aria-label="토끼 모양 후무스 쿠키 일러스트">
+            <ellipse cx="130" cy="272" rx="78" ry="12" fill="#134611" opacity=".12"/>
+            <g>
+              <rect x="52" y="52" width="34" height="92" rx="17" fill="#E7C089" stroke="#C79A5B" stroke-width="3" transform="rotate(-14 69 98)"/>
+              <rect x="174" y="52" width="34" height="92" rx="17" fill="#E7C089" stroke="#C79A5B" stroke-width="3" transform="rotate(14 191 98)"/>
+              <rect x="62" y="64" width="14" height="62" rx="7" fill="#F3D7A9" transform="rotate(-14 69 98)"/>
+              <rect x="184" y="64" width="14" height="62" rx="7" fill="#F3D7A9" transform="rotate(14 191 98)"/>
+              <circle cx="130" cy="176" r="78" fill="#E7C089" stroke="#C79A5B" stroke-width="3"/>
+              <circle cx="130" cy="176" r="66" fill="none" stroke="#D9B074" stroke-width="1.5" stroke-dasharray="2 6"/>
+              <circle cx="104" cy="164" r="6.5" fill="#4A3721"/>
+              <circle cx="156" cy="164" r="6.5" fill="#4A3721"/>
+              <circle cx="105.5" cy="161.5" r="2" fill="#fff"/>
+              <circle cx="157.5" cy="161.5" r="2" fill="#fff"/>
+              <path d="M130 182c-5 0-9 4-9 8s4 7 9 7 9-3 9-7-4-8-9-8Z" fill="#C4705C"/>
+              <path d="M130 197v6M130 203c-4 6-10 8-16 8M130 203c4 6 10 8 16 8" stroke="#8C5A3C" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+              <g fill="#B08A55" opacity=".75">
+                <circle cx="88" cy="206" r="2.6"/><circle cx="98" cy="226" r="2.2"/><circle cx="120" cy="236" r="2.4"/>
+                <circle cx="150" cy="232" r="2.2"/><circle cx="170" cy="212" r="2.6"/><circle cx="162" cy="238" r="2"/>
+                <circle cx="78" cy="186" r="2"/><circle cx="182" cy="190" r="2"/>
+              </g>
+              <path d="M66 128c8-10 22-14 34-8" stroke="#F6EBD8" stroke-width="0" fill="none"/>
+            </g>
+          </svg>
+          <span class="hc-stamp">Coming<br>Soon</span>
+        </div>
+        <p class="hc-caption">2013년의 그린 후무스를, 손에 들 수 있는 디저트로.</p>
+      </div>
+
+      <div class="hummus-copy">
+        <p class="eyebrow"><span>03</span> HUMMUS COOKIE</p>
+        <h2>그린 후무스,<br><span class="hl">쿠키</span>가 되다</h2>
+        <div class="coming-badge"><span class="pulse"></span> Coming Soon · 온라인 주문 준비 중</div>
+        <p class="sec-lead">
+          2013년부터 마치래빗의 대표 메뉴였던 그린 후무스.
+          병아리콩으로 만든 그 맛을 토끼 모양 쿠키에 담아,
+          선물할 수 있는 디저트로 준비하고 있습니다.
+          서초동의 베이커리와 함께 굽습니다.
+        </p>
+
+        <div class="product-grid">
+          <!-- 주문 연동 지점: 출시 시 각 카드의 mailto를 결제 URL로 바꾸고 dl의 가격을 채웁니다. -->
+          <article class="product" data-sku="hummus-cookie-6">
+            <div class="p-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="22" y="8" width="9" height="22" rx="4.5" fill="#8CC63F"/><rect x="33" y="8" width="9" height="22" rx="4.5" fill="#8CC63F"/><circle cx="32" cy="40" r="15" fill="#E7C089" stroke="#C79A5B" stroke-width="2"/><circle cx="26.5" cy="37" r="1.8" fill="#4A3721"/><circle cx="37.5" cy="37" r="1.8" fill="#4A3721"/><path d="M32 43c-2 0-3.4 1.4-3.4 2.8S30 48 32 48s3.4-1 3.4-2.2S34 43 32 43Z" fill="#C4705C"/></svg>
+            </div>
+            <header>
+              <h3>토끼 쿠키 · 6구</h3>
+              <span class="p-chip">예상 구성</span>
+            </header>
+            <p>토끼 모양 후무스 쿠키 6개입 · 기본 포장</p>
+            <dl>
+              <div><dt>가격</dt><dd>출시 시 공개</dd></div>
+              <div><dt>배송</dt><dd>온라인 주문 예정</dd></div>
+            </dl>
+            <a class="btn btn-line" href="mailto:soloncompany@naver.com?subject=후무스%20쿠키%20출시%20알림%20신청&body=이름:%0D%0A연락처:%0D%0A받고%20싶은%20소식(%20%ED%83%9D1%20):%20토끼%20쿠키%206구%20/%20선물%20패키지%2012구%20/%20그린%20후무스">출시 알림 신청</a>
+          </article>
+
+          <article class="product" data-sku="hummus-cookie-12">
+            <div class="p-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="26" width="36" height="28" rx="3" fill="#F3C63B"/><rect x="11" y="19" width="42" height="9" rx="2" fill="#134611"/><rect x="29" y="19" width="6" height="35" fill="#F8F8F4"/><path d="M32 19c-6-2-10-6-8-10s8 0 8 6c0-6 6-10 8-6s-2 8-8 10Z" fill="#8CC63F"/></svg>
+            </div>
+            <header>
+              <h3>선물 패키지 · 12구</h3>
+              <span class="p-chip">예상 구성</span>
+            </header>
+            <p>토끼 쿠키 12개입 · 선물용 패키지</p>
+            <dl>
+              <div><dt>가격</dt><dd>출시 시 공개</dd></div>
+              <div><dt>용도</dt><dd>선물 · 단체 주문</dd></div>
+            </dl>
+            <a class="btn btn-line" href="mailto:soloncompany@naver.com?subject=후무스%20쿠키%20선물%20패키지%20문의&body=이름:%0D%0A연락처:%0D%0A필요한%20수량:%0D%0A희망%20수령일:">선물·단체 문의</a>
+          </article>
+
+          <article class="product" data-sku="green-hummus">
+            <div class="p-icon">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30h48c0 12-10.5 21-24 21S8 42 8 30Z" fill="#134611"/><ellipse cx="32" cy="30" rx="24" ry="6" fill="#8CC63F"/><path d="M20 29c3-4 9-4 12 0s9 4 12 0" stroke="#6DA832" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="32" cy="27" r="2.4" fill="#F8F8F4"/></svg>
+            </div>
+            <header>
+              <h3>그린 후무스</h3>
+              <span class="p-chip">예상 구성</span>
+            </header>
+            <p>2013년부터 이어온 대표 메뉴 · 떠먹는 형태</p>
+            <dl>
+              <div><dt>가격</dt><dd>출시 시 공개</dd></div>
+              <div><dt>구성</dt><dd>단품 · 세트</dd></div>
+            </dl>
+            <a class="btn btn-line" href="mailto:soloncompany@naver.com?subject=그린%20후무스%20출시%20알림%20신청&body=이름:%0D%0A연락처:%0D%0A받고%20싶은%20소식:">출시 알림 신청</a>
+          </article>
+        </div>
+
+        <p class="hummus-note">
+          출시와 동시에 이 자리에서 바로 주문·결제할 수 있도록 준비하고 있습니다.
+          선물·단체 주문은 미리 상담해 주세요.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Franchise =================================================== -->
+  <section class="franchise" id="franchise">
+    <div class="wrap">
+      <header class="sec-head light reveal">
+        <p class="eyebrow"><span>04</span> 1인 창업 · EQC SYSTEM</p>
+        <h2>혼자서도<br>되는 <span class="hl">프랜차이즈</span></h2>
+        <p class="sec-lead">
+          아르바이트생의 연차와 퇴직금까지 챙겨야 하는 시대,
+          인건비 부담은 외식업계 최대 리스크가 되었습니다.
+          마치래빗은 이에 대한 현실적 해답을 제시합니다.
+        </p>
+      </header>
+
+      <div class="eqc reveal">
+        <div class="eqc-word" aria-hidden="true">E<em>Q</em>C</div>
+        <div class="eqc-desc">
+          <strong>Easy, Quick, Comfortable.</strong>
+          쉽고, 빠르고, 편해야 오래 갑니다.
+          이 철학이 메뉴와 운영, 공간에 녹아 있습니다.
+        </div>
+      </div>
+
+      <div class="fr-cards">
+        <article class="fr-card reveal">
+          <span class="fr-num">01</span>
+          <h3>1인 운영</h3>
+          <p>1인 창업에 최적화된 동선과 시스템으로 인력 의존도를 최소화합니다. 2013년부터 꾸준히 생존해 온 1세대 샐러드·건강식 브랜드의 운영 노하우를 그대로 옮겼습니다.</p>
+        </article>
+        <article class="fr-card reveal">
+          <span class="fr-num">02</span>
+          <h3>낮은 고정비</h3>
+          <p>가로수길에서 11년 간 직원과 함께 홀 장사를 했지만 남는 건 없었습니다. 그래서 답은 가벼움이었습니다. 포장과 픽업 중심으로, 배달 플랫폼 수수료를 고려한 코스트 설계로 운영 비용을 최소화했습니다.</p>
+        </article>
+        <article class="fr-card reveal">
+          <span class="fr-num">03</span>
+          <h3>EQC 시스템</h3>
+          <p>브랜드 운영은 EQC(Easy, Quick, Comfortable)를 기반으로 표준화되어 있습니다. 메뉴부터 오퍼레이션까지 창업자가 쉽게 익히고 빠르게 실행할 수 있도록 최적화했습니다.</p>
+        </article>
+      </div>
+
+      <div class="expand reveal">
+        <span class="ex-label">BRAND EXPANSION</span>
+        <ul>
+          <li><b>Salad</b><span>샐러드 · 포케</span></li>
+          <li><b>Bakery</b><span>후무스 쿠키 · 베이커리</span></li>
+          <li><b>Product</b><span>그린 후무스 · 소스</span></li>
+          <li><b>Beauty</b><span>뷰티 · 웰니스</span></li>
+        </ul>
+      </div>
+
+      <div class="fr-cta reveal">
+        <div>
+          <strong>가맹·협업 상담</strong>
+          <span>상세 조건과 수익 구조는 상담에서 안내드립니다.</span>
+        </div>
+        <a class="btn btn-mustard" href="mailto:soloncompany@naver.com?subject=마치래빗%201인%20창업%20상담%20문의&body=이름:%0D%0A연락처:%0D%0A희망%20지역:%0D%0A문의%20내용:">상담 문의하기</a>
+      </div>
+    </div>
+    <svg class="ear-row" aria-hidden="true"><rect width="100%" height="100%" fill="url(#p-ears)"/></svg>
+  </section>
+
+  <!-- ==== Contact ===================================================== -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow"><span>05</span> CONTACT</p>
+        <h2>한 그릇,<br>더 <span class="hl">가까이</span></h2>
+      </header>
+
+      <div class="contact-grid">
+        <div class="c-block reveal">
+          <h3>본점 · 본사</h3>
+          <p class="c-big">서울특별시 서초구<br>사임당로 31, 201호</p>
+          <p class="c-small">본점은 현재 <strong>배달 전문</strong>으로 운영합니다.</p>
+        </div>
+
+        <div class="c-block reveal">
+          <h3>문의</h3>
+          <p class="c-big"><a href="mailto:soloncompany@naver.com">soloncompany@naver.com</a></p>
+          <p class="c-small">협업·취재·가맹·후무스 쿠키 문의를 모두 이곳으로 받습니다.</p>
+        </div>
+
+        <div class="c-block reveal">
+          <h3>채널</h3>
+          <ul class="c-links">
+            <li><a href="https://www.instagram.com/marchrabbitsalad" target="_blank" rel="noopener noreferrer">Instagram <span>@marchrabbitsalad</span></a></li>
+            <li><a href="https://www.youtube.com/@marchrabbit-estd2013" target="_blank" rel="noopener noreferrer">YouTube <span>@marchrabbit-estd2013</span></a></li>
+          </ul>
+          <p class="c-small">마치래빗의 오랜 기록과 신메뉴 소식은 SNS에서 가장 먼저 전합니다.</p>
+        </div>
+
+        <div class="c-block reveal">
+          <h3>배달 주문</h3>
+          <ul class="delivery">
+            <li><span>쿠팡이츠</span></li>
+            <li><span>배달의민족</span></li>
+            <li><span>요기요</span></li>
+          </ul>
+          <p class="c-small">앱에서 <strong>'마치래빗 샐러드 본점'</strong>을 검색해 주세요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ==== Footer ======================================================== -->
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <svg class="foot-mark" aria-hidden="true"><use href="#i-mark"></use></svg>
+      <div>
+        <strong>March rabbit</strong>
+        <span>Salad · ESTD 2013 · SEOUL</span>
+      </div>
+    </div>
+    <p class="foot-line">한 그릇에 담은 진정성, <span>Better than before.</span></p>
+    <div class="foot-meta">
+      <span>© <span id="year">2026</span> March rabbit. All rights reserved.</span>
+      <span class="foot-ver">Site v1.0</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
