@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marchrabbit.co.kr/sitemap.xml
