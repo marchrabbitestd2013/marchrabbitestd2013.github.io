@@ -657,6 +657,19 @@ section[id]{scroll-margin-top:86px}
   padding-top:clamp(18px,2.6vw,26px);margin:0;
 }
 .foot-line span{font-family:var(--font-serif);font-weight:400;letter-spacing:0;color:rgba(248,248,244,.85)}
+.foot-biz{
+  display:grid;gap:3px;
+  border-top:1px solid rgba(248,248,244,.18);
+  padding-top:clamp(16px,2.4vw,22px);
+  font-size:.76rem;line-height:1.7;letter-spacing:-.01em;
+}
+.foot-biz p{margin:0;display:flex;gap:10px}
+.foot-biz .k{flex:none;min-width:92px;font-weight:600;color:rgba(248,248,244,.42)}
+.foot-biz .v{color:rgba(248,248,244,.74)}
+@media (max-width:520px){
+  .foot-biz p{display:block}
+  .foot-biz .k{margin-right:8px}
+}
 .foot-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.74rem;color:rgba(248,248,244,.5)}
 .foot-ver{letter-spacing:.12em;font-family:var(--font-con)}
 
