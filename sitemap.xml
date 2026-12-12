@@ -3,12 +3,32 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://marchrabbit.co.kr/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://marchrabbit.co.kr/assets/og-image.jpg</image:loc>
       <image:title>마치래빗 매장 외관</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marchrabbit.co.kr/story/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://marchrabbit.co.kr/assets/story/story-01-og.jpg</image:loc>
+      <image:title>마치래빗 이야기 — 창업자의 기록</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marchrabbit.co.kr/story/2012-beginning.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://marchrabbit.co.kr/assets/story/2012-note-first-page.jpg</image:loc>
+      <image:title>2012년 10월 15일, 노트 첫 장</image:title>
     </image:image>
   </url>
 </urlset>
