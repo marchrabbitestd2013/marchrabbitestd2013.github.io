@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://marchrabbit.co.kr/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://marchrabbit.co.kr/story/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -29,6 +29,36 @@
     <image:image>
       <image:loc>https://marchrabbit.co.kr/assets/story/2012-note-first-page.jpg</image:loc>
       <image:title>2012년 10월 15일, 노트 첫 장</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marchrabbit.co.kr/story/2013-farms-and-wall.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://marchrabbit.co.kr/assets/story/story-02-og.jpg</image:loc>
+      <image:title>필요한 야채가 뭔지도 모른 채 전국 농장을 뒤지다 — 아무도 몰라주던 시절의 벽</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marchrabbit.co.kr/story/2015-poke-miracle.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://marchrabbit.co.kr/assets/story/story-03-og.jpg</image:loc>
+      <image:title>해적 도시락에서 시작된 포케의 기적 — 5,000원 한 끼가 '포케 샐러드'를 만들다</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marchrabbit.co.kr/story/2014-giva-week.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://marchrabbit.co.kr/assets/story/story-04-og.jpg</image:loc>
+      <image:title>노란 풍선 150개, 5만 명의 가을 — 아무도 시키지 않은 축제 '지바위크'</image:title>
     </image:image>
   </url>
 </urlset>

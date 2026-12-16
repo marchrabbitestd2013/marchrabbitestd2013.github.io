@@ -966,6 +966,7 @@ section[id]{scroll-margin-top:86px}
 @media (max-width:760px){
   .axis-intro{grid-template-columns:1fr}
   .founder{padding:22px 20px;border-radius:16px}
+  .founder-eps a{font-size:.82rem}
   .founder::after{display:none}
   .pos-grid{grid-template-columns:1fr}
   .pos-label{margin-bottom:2px}
@@ -993,6 +994,24 @@ section[id]{scroll-margin-top:86px}
 }
 .founder-link span{display:inline-block;transition:transform .25s ease}
 .founder-link:hover span{transform:translateX(4px)}
+
+/* ---- founder's note : 이야기 연재 목록 ---- */
+.founder-eps{
+  list-style:none;margin:16px 0 0;padding:0;max-width:640px;position:relative;z-index:1;
+  display:grid;gap:0;
+}
+.founder-eps li + li{border-top:1px solid rgba(19,70,17,.12)}
+.founder-eps a{
+  display:flex;align-items:baseline;gap:12px;padding:9px 0;
+  text-decoration:none;font-size:.86rem;line-height:1.55;color:rgba(30,32,29,.82);
+  transition:color .2s ease;
+}
+.founder-eps a:hover{color:var(--forest)}
+.founder-eps b{
+  flex:0 0 auto;font-family:var(--font-con);font-weight:700;font-size:.76rem;
+  letter-spacing:.14em;color:var(--forest);
+}
+.founder-eps span{word-break:keep-all}
 
 /* ============ 이야기 목록 ============ */
 .story-index{position:relative;padding:clamp(30px,4.6vw,60px) 0 var(--sec);overflow:hidden}
@@ -1097,6 +1116,24 @@ a.ep:hover .ep-more span{transform:translateX(4px)}
   font-family:var(--font-con);font-size:1.02em;letter-spacing:.04em;
   background:rgba(243,198,59,.22);border-radius:5px;padding:1px 6px;color:#4a3a06;
 }
+.story-body strong{font-weight:700;color:#0f3b0e}
+.story-body .story-menu{
+  list-style:none;margin:0 0 1.5em;padding:16px 20px;display:grid;gap:8px;
+  background:rgba(243,198,59,.14);border-left:3px solid var(--mustard);border-radius:0 10px 10px 0;
+  font-size:clamp(.94rem,1.02vw,1rem);line-height:1.8;
+}
+.story-body .story-menu li{padding-left:14px;position:relative;word-break:keep-all}
+.story-body .story-menu li::before{
+  content:"";position:absolute;left:0;top:.8em;width:6px;height:6px;border-radius:50%;background:var(--forest);
+}
+.story-gallery{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.2vw,14px);
+  margin:clamp(24px,3.2vw,38px) 0;
+}
+.story-gallery .story-fig{margin:0}
+.story-gallery .story-fig figcaption{font-size:.72rem;line-height:1.55}
+.story-gallery .story-fig figcaption b{display:block;margin:0 0 2px}
+.story-gallery.is-two{grid-template-columns:repeat(2,1fr);max-width:440px;margin-inline:auto}
 
 .story-body .story-open{
   margin:0 0 clamp(24px,3vw,34px);padding:clamp(20px,2.6vw,28px) clamp(20px,2.8vw,32px);
@@ -1164,6 +1201,7 @@ a.ep:hover .ep-more span{transform:translateX(4px)}
   .ep.is-soon .ep-thumb{aspect-ratio:16/9;place-items:stretch}
   .ep.is-soon .ep-soon-mark{margin:auto}
   .story-next{grid-template-columns:1fr}
+  .story-gallery,.story-gallery.is-two{grid-template-columns:1fr;max-width:440px;margin-inline:auto}
   .story-body .story-open{padding:18px 18px;border-radius:0 12px 12px 0}
   .story-body blockquote{padding:14px 16px}
   .story-top h1 em{font-size:.7em}
