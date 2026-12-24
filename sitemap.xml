@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://marchrabbit.co.kr/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://marchrabbit.co.kr/story/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://marchrabbit.co.kr/story/2012-beginning.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -32,8 +32,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://marchrabbit.co.kr/story/2013-team-and-location.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://marchrabbit.co.kr/assets/story/2013-team-and-location-og.jpg</image:loc>
+      <image:title>우리나라도 언젠가는 이런 샐러드 레스토랑이 생기겠구나 — 팀과 로케이션, 2013년 봄</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marchrabbit.co.kr/story/2013-yellow-wall.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://marchrabbit.co.kr/assets/story/2013-yellow-wall-og.jpg</image:loc>
+      <image:title>건물을 한 색으로 다 칠해버리자 — 노란 외벽과 오픈 전야, 2013년 5월</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://marchrabbit.co.kr/story/2013-farms-and-wall.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -42,23 +62,23 @@
     </image:image>
   </url>
   <url>
-    <loc>https://marchrabbit.co.kr/story/2015-poke-miracle.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://marchrabbit.co.kr/assets/story/story-03-og.jpg</image:loc>
-      <image:title>해적 도시락에서 시작된 포케의 기적 — 5,000원 한 끼가 '포케 샐러드'를 만들다</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://marchrabbit.co.kr/story/2014-giva-week.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://marchrabbit.co.kr/assets/story/story-04-og.jpg</image:loc>
       <image:title>노란 풍선 150개, 5만 명의 가을 — 아무도 시키지 않은 축제 '지바위크'</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marchrabbit.co.kr/story/2015-poke-miracle.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://marchrabbit.co.kr/assets/story/story-03-og.jpg</image:loc>
+      <image:title>해적 도시락에서 시작된 포케의 기적 — 5,000원 한 끼가 '포케 샐러드'를 만들다</image:title>
     </image:image>
   </url>
 </urlset>
